@@ -1,7 +1,6 @@
-🏥 Hospital Management System
+# 🏥 Hospital Management System
 
-
-# Description
+## Description
 
 The **Hospital Management System** is a console-based application developed using **Core Java** to simplify the management of patients, doctors, and appointments. Built using **Visual Studio Code**, the project follows **Object-Oriented Programming (OOP)** principles and provides a menu-driven interface for performing CRUD (Create, Read, Update, Delete) operations.
 
