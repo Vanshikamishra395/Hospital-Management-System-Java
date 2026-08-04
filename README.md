@@ -1,4 +1,5 @@
-Hospitial-Management-System-Java
+🏥 Hospital Management System
+
 
 # Description
 
